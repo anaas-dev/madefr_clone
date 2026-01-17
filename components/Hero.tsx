@@ -58,6 +58,8 @@ const Hero: React.FC = () => {
         >
           Soutenir le Made.fr
         </a>
+
+        <div className="w-24 h-1.5 bg-blue-600 mx-auto rounded-full mt-4"></div>
       </div>
     </section>
   );
