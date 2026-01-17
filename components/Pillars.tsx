@@ -18,12 +18,12 @@ const Pillars: React.FC = () => {
         <div className="text-center mb-20">
           <h2 className="text-4xl font-black text-slate-900 mb-4 tracking-tight">Les 8 Piliers de l'Écosystème Made.fr</h2>
           <a
-            href="https://ulule.com/made-fr"
+            href="https://www.ulule.com/made-fr"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block text-blue-600 hover:text-blue-800 font-semibold mb-4 transition-colors"
+            className="inline-block px-6 py-3 border-2 border-blue-600 rounded-xl text-blue-600 hover:bg-blue-600 hover:text-white font-semibold mb-6 transition-all"
           >
-            ulule.com/made-fr
+            Soutenir le Made.fr
           </a>
           <div className="w-24 h-1.5 bg-blue-600 mx-auto rounded-full mb-6"></div>
           <p className="text-lg text-slate-500 max-w-3xl mx-auto">
