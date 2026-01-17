@@ -49,6 +49,15 @@ const Hero: React.FC = () => {
             className="w-full"
           ></iframe>
         </div>
+
+        <a
+          href="https://www.ulule.com/made-fr"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block px-6 py-3 border-2 border-blue-600 rounded-xl text-blue-600 hover:bg-blue-600 hover:text-white font-semibold transition-all mt-12"
+        >
+          Soutenir le Made.fr
+        </a>
       </div>
     </section>
   );
