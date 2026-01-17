@@ -17,6 +17,14 @@ const Pillars: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-20">
           <h2 className="text-4xl font-black text-slate-900 mb-4 tracking-tight">Les 8 Piliers de l'Écosystème Made.fr</h2>
+          <a
+            href="https://ulule.com/made-fr"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-blue-600 hover:text-blue-800 font-semibold mb-4 transition-colors"
+          >
+            ulule.com/made-fr
+          </a>
           <div className="w-24 h-1.5 bg-blue-600 mx-auto rounded-full mb-6"></div>
           <p className="text-lg text-slate-500 max-w-3xl mx-auto">
             Amazon, Tiktok, Instagram, Meta ads, Service-après-vente, SEO/GEO, Influencers, UGC, fournisseurs et prestataires locaux sont tous regroupés sur une seule plateforme.

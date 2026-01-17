@@ -8,9 +8,9 @@ const Footer: React.FC = () => {
           <div className="max-w-md">
             <div className="flex items-center gap-3 mb-6">
               <img
-                src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/10b76842-3cd0-499a-a127-dc38114ce014"
+                src="/logo.png"
                 alt="Made.fr"
-                className="h-16 w-auto"
+                className="h-16 w-auto brightness-0 invert"
               />
             </div>
             <p className="text-slate-400 leading-relaxed text-lg font-light">
@@ -35,7 +35,6 @@ const Footer: React.FC = () => {
           <p className="order-2 md:order-1">&copy; 2026 Made.fr — Tous droits réservés.</p>
           <div className="flex items-center gap-8 order-1 md:order-2">
             <a href="mailto:we@made.fr" className="hover:text-white transition-colors">Contact</a>
-            <a href="#" className="hover:text-white transition-colors">Mentions Légales</a>
             <p className="flex items-center gap-2">
               Bâtit avec <span className="text-red-500 animate-pulse">❤</span> en France
             </p>
